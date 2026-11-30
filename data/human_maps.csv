@@ -1,0 +1,2 @@
+map_id,participant_id,rating_1_5,director_mode,victory,final_hp,waves_survived,final_coins,route_length,num_turns,straightness,buildable_near_route,choke_points,dead_ends,coverage,blocked_ratio,quality_score
+human_31d6cf88c6337c1c,local,4,none,0,0,12,31,32.0,15.0,1.6842105263157894,59.0,9.0,11.0,0.49295774647887325,0.2773109243697479,0.5
